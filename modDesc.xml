@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="116">
 	<author>WDmods</author>
-    <version>1.0.3.8</version>
+    <version>1.0.3.9</version>
     <title>Tractor Terrain Dynamics
 	  <en>Tractor Terrain Dynamics</en>
 	  <de>Traktor-Gelände-Dynamik</de>
@@ -14,6 +14,15 @@
 	</title>
     <description>
 <en><![CDATA[
+CHANGELOG 1.0.3.9 (dedicated server optimisation):
+* Removed repeated disk reads of vehicles.xml and vehicle config files
+* Fixed Lua error spam when all wheels lose ground contact
+* Greatly reduced multiplayer network traffic (driver-only reports, batched server sync, single moisture broadcast)
+* Ruts are now created by the server only (no more double-depth ruts in multiplayer)
+* Parked vehicles update less often; capped memory caches
+* HUD and calibrator not loaded on dedicated servers
+* Settings changes restricted to admins
+
 Revolutionary terrain dynamics system that simulates realistic wheel slip and soil moisture effects!
 Experience authentic vehicle physics where ground conditions affect traction, efficiency, and driving behavior.
 
