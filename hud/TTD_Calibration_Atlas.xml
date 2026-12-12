@@ -1,0 +1,33 @@
+<texture>
+    <meta>
+        <filename>TTD_Calibration_Atlas.dds</filename>
+        <size width="512" height="256"/>
+    </meta>
+    <slices>
+        <slice id="backgroundCal"        uvs="231px 5px 275px 110px"/>
+        <slice id="separatorCal"         uvs="251px 173px 240px 3px"/>
+        <slice id="sliderCal"            uvs="447px 186px 25px 25px"/>
+        <slice id="buttonReset"          uvs="294px 181px 47px 35px"/>
+        <slice id="pageNext"             uvs="304px 123px 31px 36px"/>
+		<slice id="pageBack"             uvs="247px 123px 31px 36px"/>
+        <slice id="rollingResistance"    uvs="122px 69px 45px 42px"/>
+        <slice id="wheelSlip"            uvs="67px 13px 45px 42px"/>
+        <slice id="frictionGrip"         uvs="122px 13px 45px 43px"/>
+        <slice id="engineLoad"           uvs="178px 13px 45px 44px"/>
+        <slice id="moistureInfluence"    uvs="11px 13px 45px 43px"/>
+        <slice id="tractorSink"          uvs="66px 69px 45px 43px"/>
+        <slice id="trailerSink"          uvs="12px 70px 43px 41px"/>
+        <slice id="lowTrailerSink"       uvs="178px 69px 45px 43px"/>
+		<slice id="exitCal"              uvs="250px 181px 35px 35px"/>
+		<slice id="cellBackground"       uvs="345px 120px 109px 47px"/>
+		<!-- Page_2 -->
+		<slice id="sinkPullerDown"   uvs="9px 122px 46px 42px"/>
+        <slice id="sinkPullerUp"     uvs="64px 122px 46px 42px"/>
+        <slice id="sinkTrailerDown"  uvs="121px 122px 45px 42px"/>
+        <slice id="sinkTrailerUp"    uvs="176px 123px 46px 41px"/>
+        <slice id="sinkDigRate"      uvs="9px 173px 46px 42px"/>
+        <slice id="sinkDigMax"       uvs="64px 173px 46px 42px"/>
+        <slice id="sinkDigSpeed"     uvs="121px 173px 45px 42px"/>
+        <slice id="sinkCargoEffect"  uvs="176px 173px 45px 42px"/>
+    </slices>
+</texture>

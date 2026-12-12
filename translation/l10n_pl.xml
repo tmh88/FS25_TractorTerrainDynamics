@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="ui_ttdSettings_title"           text="Fizyka traktora na polu"/>
+        <text name="ui_ttdDifficulty_title"         text="Poziom trudności"/>
+        <text name="ui_ttdDifficulty_description"   text="Reguluje intensywność fizyki gruntu. Łatwy — prawie standardowa fizyka gry. Trudny — ekstremalny realizm z głębokim zakopaniem i silnym poślizgiem."/>
+        <text name="ui_ttdDifficulty_easy"          text="Łatwy"/>
+        <text name="ui_ttdDifficulty_medium"        text="Średni"/>
+        <text name="ui_ttdDifficulty_hard"          text="Trudny"/>
+        <text name="ui_ttdSurfaceMode_title"        text="Tryb nawierzchni"/>
+        <text name="ui_ttdSurfaceMode_roads_only"   text="Tylko drogi"/>
+        <text name="ui_ttdSurfaceMode_description"  text="Na jakich powierzchniach działa TTD. Tylko pole — fizyka tylko na polach. Pole i drogi — pełna fizyka. Tylko drogi — fizyka pola wyłączona (idealne dla kompatybilności z innymi modami fizyki pola), ale naturalne powierzchnie i deformacja dróg nadal działają."/>
+        <text name="ui_ttdSurfaceMode_field_only"   text="Tylko pole"/>
+        <text name="ui_ttdSurfaceMode_full"         text="Pole i drogi"/>
+        <text name="ui_ttdDeformation_title"        text="Deformacja dróg polnych"/>
+        <text name="ui_ttdDeformation_description"  text="Włącza deformację gruntu na drogach polnych (trawa, błoto, piasek i żwir). Nie działa na polach. Wyłącz dla lepszej wydajności."/>
+        <text name="ui_ttdDeformation_off"          text="Wyłączone"/>
+        <text name="ui_ttdDeformation_on"           text="Włączone"/>
+        <text name="ui_ttdDeformation_locked"       text="Niedostępne w trybie 'Tylko pole'"/>
+
+        <text name="input_TTD_CALIBRATION"          text="Kalibracja TTD"/>
+        <text name="input_TTD_CAL_TOGGLE_MOUSE"     text="Kursor TTD"/>
+        <text name="input_TTD_MOVE_HUD"             text="Przenieś TTD HUD"/>
+
+        <text name="ttd_param_grip_soil"            text="Opór toczenia"/>
+        <text name="ttd_param_wheel_grip"           text="Poślizg kół"/>
+        <text name="ttd_param_surface_grip"         text="Tarcie o podłoże"/>
+        <text name="ttd_param_wet_limit"            text="Wpływ wilgoci"/>
+        <text name="ttd_param_tractor_float"        text="Zapadanie ciągnika"/>
+
+        <text name="ttd_param_puller_change_down"   text="Prędkość zapadania"/>
+        <text name="ttd_param_puller_change_up"     text="Prędkość regeneracji"/>
+        <text name="ttd_param_dig_sink_rate"        text="Prędkość kopania"/>
+        <text name="ttd_param_dig_sink_max"         text="Maks. kopanie"/>
+        <text name="ttd_param_dig_speed"            text="Prędkość kopania"/>
+		<text name="ttd_param_sink_depression"      text="Zapadanie w zagłębieniu"/>
+        <text name="ttd_param_sink_hill"            text="Zapadanie na wzgórzu"/>
+        <text name="ttd_param_sink_asym_pow"        text="Asymetria terenu"/>
+
+        <text name="ttd_dry"                        text="sucho"/>
+        <text name="ttd_wet"                        text="mokro"/>
+        <text name="ttd_natural_grass"              text="Trawa"/>
+        <text name="ttd_natural_dirt"               text="Błoto"/>
+        <text name="ttd_natural_sand"               text="Piasek"/>
+        <text name="ttd_natural_gravel"             text="Żwir"/>
+		<text name="ttd_preset_label"               text="Preset"/>
+
+        <text name="ttd_admin_only"                 text="Tylko admini serwera"/>
+		<text name="ttd_deformation_hint_title"     text="Deformacja terenu"/>
+        <text name="ttd_deformation_hint_text"      text="Koła deformują teren. Napraw go narzędziami do terraformowania."/>
+    </texts>
+</l10n>

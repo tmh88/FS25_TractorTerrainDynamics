@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="ui_ttdSettings_title"           text="Física del tractor en el campo"/>
+        <text name="ui_ttdDifficulty_title"         text="Dificultad"/>
+        <text name="ui_ttdDifficulty_description"   text="Ajusta la intensidad de la física del suelo. Fácil — casi la física estándar del juego. Difícil — realismo extremo con atascos profundos y fuerte patinaje."/>
+        <text name="ui_ttdDifficulty_easy"          text="Fácil"/>
+        <text name="ui_ttdDifficulty_medium"        text="Media"/>
+        <text name="ui_ttdDifficulty_hard"          text="Difícil"/>
+        <text name="ui_ttdSurfaceMode_title"        text="Modo de superficie"/>
+        <text name="ui_ttdSurfaceMode_roads_only"   text="Solo carreteras"/>
+        <text name="ui_ttdSurfaceMode_description"  text="En qué superficies actúa TTD. Solo campo — física solo en campos. Campo y carreteras — física completa. Solo carreteras — física de campo desactivada (perfecto para compatibilidad con otros mods de física de campo), pero las superficies naturales y la deformación de carreteras siguen activas."/>
+        <text name="ui_ttdSurfaceMode_field_only"   text="Solo campo"/>
+        <text name="ui_ttdSurfaceMode_full"         text="Campo y carreteras"/>
+        <text name="ui_ttdDeformation_title"        text="Deformación de caminos rurales"/>
+        <text name="ui_ttdDeformation_description"  text="Activa la deformación del terreno en caminos rurales (hierba, barro, arena y grava). No funciona en campos. Desactiva para mejor rendimiento."/>
+        <text name="ui_ttdDeformation_off"          text="Apagado"/>
+        <text name="ui_ttdDeformation_on"           text="Encendido"/>
+        <text name="ui_ttdDeformation_locked"       text="No disponible en modo 'Solo campo'"/>
+
+        <text name="input_TTD_CALIBRATION"          text="Calibración TTD"/>
+        <text name="input_TTD_CAL_TOGGLE_MOUSE"     text="Cursor TTD"/>
+        <text name="input_TTD_MOVE_HUD"             text="Mover TTD HUD"/>
+
+        <text name="ttd_param_grip_soil"            text="Resistencia rodadura"/>
+        <text name="ttd_param_wheel_grip"           text="Patinaje ruedas"/>
+        <text name="ttd_param_surface_grip"         text="Fricción suelo"/>
+        <text name="ttd_param_wet_limit"            text="Efecto humedad"/>
+        <text name="ttd_param_tractor_float"        text="Hundimiento tractor"/>
+
+        <text name="ttd_param_puller_change_down"   text="Velocidad hundimiento"/>
+        <text name="ttd_param_puller_change_up"     text="Velocidad recuperación"/>
+        <text name="ttd_param_dig_sink_rate"        text="Velocidad excavación"/>
+        <text name="ttd_param_dig_sink_max"         text="Excavación máxima"/>
+        <text name="ttd_param_dig_speed"            text="Velocidad excavación"/>
+		<text name="ttd_param_sink_depression"      text="Hundimiento en depresión"/>
+        <text name="ttd_param_sink_hill"            text="Hundimiento en colina"/>
+        <text name="ttd_param_sink_asym_pow"        text="Asimetría relieve"/>
+
+        <text name="ttd_dry"                        text="seco"/>
+        <text name="ttd_wet"                        text="húmedo"/>
+        <text name="ttd_natural_grass"              text="Hierba"/>
+        <text name="ttd_natural_dirt"               text="Barro"/>
+        <text name="ttd_natural_sand"               text="Arena"/>
+        <text name="ttd_natural_gravel"             text="Grava"/>
+		<text name="ttd_preset_label"               text="Ajuste"/>
+		
+		<text name="ttd_deform_depth"               text="Profundidad de la rodera"/>
+        <text name="ttd_deform_max_depth"           text="Profundidad máxima"/>
+        <text name="ttd_deform_segment"             text="Frecuencia de roderas"/>
+        <text name="ttd_deform_speed"               text="Velocidad de formación de roderas"/>
+        <text name="ttd_deform_width_min"           text="Ancho mínimo"/>
+        <text name="ttd_deform_width_max"           text="Ancho máximo"/>
+        <text name="ttd_deform_wet_min"             text="Humedad mínima"/>
+        <text name="ttd_deform_wet_max"             text="Humedad máxima"/>
+
+        <text name="ttd_admin_only"                 text="Solo admins del servidor"/>
+		<text name="ttd_deformation_hint_title" text="Deformación del terreno"/>
+        <text name="ttd_deformation_hint_text"  text="Tus ruedas están deformando el terreno. Repáralo con herramientas de terraformación."/>
+    </texts>
+</l10n>

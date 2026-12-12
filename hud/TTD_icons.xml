@@ -1,0 +1,18 @@
+<texture>
+    <meta>
+        <filename>TTD_icons.dds</filename>
+        <size width="512" height="512"/>
+    </meta>
+    <slices>
+        <slice id="background" uvs="144px 36px 327px 33px"/>
+        <slice id="sink" uvs="111px 139px 25px 26px"/>
+		<slice id="efficiency" uvs="70px 187px 122px 80px"/>
+        <slice id="friction" uvs="77px 140px 25px 25px"/>
+        <slice id="separator" uvs="16px 20px 3px 18px"/>
+		<slice id="moisture" uvs="231px 275px 63px 63px"/>
+		<slice id="tyrewear" uvs="176px 280px 46px 54px"/>
+		<slice id="backgroundCal" uvs="299px 108px 126px 164px"/>
+		<slice id="separatorCal" uvs="324px 108px 100px 20px"/>
+        <slice id="sliderCal" uvs="329px 304px 21px 34px"/>
+    </slices>
+</texture>

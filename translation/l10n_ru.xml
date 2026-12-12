@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="ui_ttdSettings_title"           text="Физика трактора на поле"/>
+        <text name="ui_ttdDifficulty_title"         text="Сложность"/>
+        <text name="ui_ttdDifficulty_description"   text="Настройка интенсивности физики грунта. Лёгкая — почти стандартная физика игры. Высокая — экстремальный реализм с глубоким застреванием и сильной пробуксовкой."/>
+        <text name="ui_ttdDifficulty_easy"          text="Лёгкая"/>
+        <text name="ui_ttdDifficulty_medium"        text="Средняя"/>
+        <text name="ui_ttdDifficulty_hard"          text="Высокая"/>
+        <text name="ui_ttdSurfaceMode_title"        text="Режим поверхности"/>
+        <text name="ui_ttdSurfaceMode_roads_only"   text="Только дороги"/>
+        <text name="ui_ttdSurfaceMode_description"  text="На каких поверхностях работает TTD. Только поле — физика только на полях. Поле и дороги — полная физика. Только дороги — физика отключена на полях (идеально для совместимости с другими модами на физику поля), но натуралы и разбивание дорог работают."/>
+        <text name="ui_ttdSurfaceMode_field_only"   text="Только поле"/>
+        <text name="ui_ttdSurfaceMode_full"         text="Поле и дороги"/>
+        <text name="ui_ttdDeformation_title"        text="Деформация полевых дорог"/>
+        <text name="ui_ttdDeformation_description"  text="Включает деформацию грунта на полевых дорогах (траве, грязи, песке и гравии). На полях не работает. Отключите для лучшей производительности."/>
+        <text name="ui_ttdDeformation_off"          text="Выкл"/>
+        <text name="ui_ttdDeformation_on"           text="Вкл"/>
+        <text name="ui_ttdDeformation_locked"       text="Недоступно в режиме «Только поле»"/>
+
+        <text name="input_TTD_CALIBRATION"          text="TTD Калибратор"/>
+        <text name="input_TTD_CAL_TOGGLE_MOUSE"     text="TTD Курсор калибратора"/>
+        <text name="input_TTD_MOVE_HUD"             text="Переместить TTD HUD"/>
+
+        <text name="ttd_param_grip_soil"            text="Сопротивление движению"/>
+        <text name="ttd_param_wheel_grip"           text="Скольжение колёс"/>
+        <text name="ttd_param_surface_grip"         text="Сцепление с грунтом"/>
+        <text name="ttd_param_wet_limit"            text="Влияние влажности"/>
+        <text name="ttd_param_tractor_float"        text="Глубина трактора"/>
+
+        <text name="ttd_param_puller_change_down"   text="Скорость погружения"/>
+        <text name="ttd_param_puller_change_up"     text="Скорость восстановления"/>
+        <text name="ttd_param_dig_sink_rate"        text="Скорость зарывания при буксе"/>
+        <text name="ttd_param_dig_sink_max"         text="Макс. зарывание"/>
+        <text name="ttd_param_dig_speed"            text="Скорость зарывания"/>
+
+        <text name="ttd_dry"                        text="сухо"/>
+        <text name="ttd_wet"                        text="мокро"/>
+        <text name="ttd_natural_grass"              text="Трава"/>
+        <text name="ttd_natural_dirt"               text="Грязь"/>
+        <text name="ttd_natural_sand"               text="Песок"/>
+        <text name="ttd_natural_gravel"             text="Гравий"/>
+		
+		<text name="ttd_deform_depth"     text="Глубина ям"/>
+        <text name="ttd_deform_max_depth" text="Макс. глубина"/>
+        <text name="ttd_deform_segment"   text="Частота колеи"/>
+        <text name="ttd_deform_speed"     text="Скорость ям"/>
+        <text name="ttd_deform_width_min" text="Узкая колея"/>
+        <text name="ttd_deform_width_max" text="Широкая колея"/>
+        <text name="ttd_deform_wet_min"   text="Мин. влажность"/>
+        <text name="ttd_deform_wet_max"   text="Макс. влажность"/>
+		<text name="ttd_preset_label"     text="Пресет"/>
+		
+		<text name="ttd_roadMapTitle"     text="Состояние дорог"/>
+        <text name="ttd_roadState1"       text="Новая"/>
+        <text name="ttd_roadState2"       text="Изношенная"/>
+        <text name="ttd_roadState3"       text="Повреждённая"/>
+        <text name="ttd_roadState4"       text="Сильно разбита"/>
+        <text name="ttd_roadState5"       text="Разрушена"/>
+
+        <text name="ttd_admin_only"                 text="Только администратор сервера"/>
+		<text name="ttd_deformation_hint_title"     text="Деформация местности"/>
+        <text name="ttd_deformation_hint_text"      text="Колёса разбивают грунт. Восстановите его инструментами терраформирования."/>
+    </texts>
+</l10n>

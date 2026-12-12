@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="116">
+	<author>WDmods</author>
+    <version>1.0.3.8</version>
+    <title>Tractor Terrain Dynamics
+	  <en>Tractor Terrain Dynamics</en>
+	  <de>Traktor-Gelände-Dynamik</de>
+	  <ru>Динамика Сцепления C Грунтом</ru>
+	  <pl>Dynamika Terenowa Ciągnika</pl>
+	  <cz>Dynamika Terénu Traktoru</cz>
+	  <sk>Dynamika Terénu Traktora</sk>
+	  <it>Dinamiche Del Terreno Per Trattori</it>
+	  <fr>Dynamique Du Terrain Pour Tracteur</fr>
+	</title>
+    <description>
+<en><![CDATA[
+Revolutionary terrain dynamics system that simulates realistic wheel slip and soil moisture effects!
+Experience authentic vehicle physics where ground conditions affect traction, efficiency, and driving behavior.
+
+KEY FEATURES:
+* Dynamic soil moisture system with seasonal variations
+* Realistic wheel slip physics based on ground types
+* Weather-adaptive moisture simulation (rain/dry cycles)
+* Full multiplayer synchronization with savegame support
+* Interactive HUD with slip and moisture monitoring
+* Support for all vehicle types (tractors, trailers, trucks)
+* Chassis-type detection (tracks, dual wheels, standard)
+
+Your vehicles now interact realistically with terrain - watch for slippery conditions and optimize your work efficiency!
+
+CHANGELOG 1.0.3.8:
+
+* Added built-in calibrator for fine-tuning the behaviour of each tractor directly in-game
+* Tracked vehicles now leave ruts just like wheeled ones
+* Completely reworked the wheel sinking system — behaviour is now noticeably smoother and more predictable
+* Fixed an issue where moisture on grass and other natural surfaces was displayed incorrectly
+* Tracked vehicles now behave differently from wheeled ones — tracks sink less, slip less and recover more easily
+* Front wheels of tractors now sink slightly less than the rear ones — just like on real machines
+* Wheel tracks now appear only while driving and no longer deepen when the vehicle is standing still
+* Fixed a bug where engine settings could fail to apply to some vehicles
+* Each vehicle now stores its own settings separately and does not affect others
+* Removed unnecessary calculations that could cause frame drops when many vehicles were present on the map
+* Improved overall performance — the game now runs more steadily
+* Cleaned up some old and unused parts left over from previous versions
+* Updated default difficulty values — they are now more balanced
+* HUD now hides together with the in-game interface — the separate toggle button has been removed
+* HUD values now match the actual physics
+* Minor fixes in the interface and settings menu
+* Improved multiplayer: server and clients now correctly share surface and vehicle state data
+* After leaving grass or dirt onto a field, sliding gradually returns to normal — no more sudden sticky slip
+* Switching between field, grass, road and object no longer gets stuck or confused
+* Trailers and seeders now transfer their resistance to the tractor instead of having no effect on physics
+* The calibrator now properly affects tractor slip when working with a trailer or seeder
+* The slip slider in the calibrator is no longer misleading — it affects behavior through resistance and grip rather than directly toggling wheel spin
+* The calibrator now shows only the settings pages that actually affect physics in the selected mode
+* Added a new Roads only mode: on fields, TTD physics is fully turned off, while on grass, dirt, sand and gravel it keeps working and keeps breaking them up
+* Improved natural surface deformation — wheels and tracks now leave marks on grass, dirt, sand and gravel
+* Broken roads are repaired manually with in-game terraforming tools — nothing repairs itself
+* Mod settings (difficulty, surface mode, deformation) can only be changed by the host, regular players can only see them
+* Improved performance: vehicles without a driver and without active surface work are no longer processed every frame
+]]></en>
+<de><![CDATA[
+Revolutionäres Gelände-Dynamik-System das realistisches Radrutschen und Bodenfeuchtigkeit simuliert!
+Erlebe authentische Fahrzeugphysik, bei der Bodenverhältnisse Traktion, Effizienz und Fahrverhalten beeinflussen.
+
+HAUPTMERKMALE:
+* Dynamisches Bodenfeuchtigkeitssystem mit saisonalen Variationen
+* Realistische Radrutsch-Physik basierend auf Bodentypen
+* Wetteradaptive Feuchtigkeitssimulation (Regen/Trocken-Zyklen)
+* Vollständige Multiplayer-Synchronisation mit Speicherstandunterstützung
+* Interaktives HUD mit Rutsch- und Feuchtigkeitsüberwachung
+* Unterstützung aller Fahrzeugtypen (Traktoren, Anhänger, LKW)
+* Fahrwerkserkennung (Raupen, Doppelreifen, Standard)
+
+ÄNDERUNGSPROTOKOLL 1.0.3.8:
+
+* Integrierter Kalibrator zur Feinabstimmung des Verhaltens jedes Traktors direkt im Spiel hinzugefügt
+* Raupenfahrzeuge hinterlassen jetzt Spuren genau wie Radfahrzeuge
+* Das Rad-Einsink-System wurde vollständig überarbeitet — das Verhalten ist jetzt deutlich flüssiger und vorhersehbarer
+* Ein Fehler wurde behoben, durch den die Feuchtigkeit auf Gras und anderen natürlichen Oberflächen falsch angezeigt wurde
+* Raupenfahrzeuge verhalten sich jetzt anders als Radfahrzeuge — Raupen sinken weniger ein, rutschen weniger und kommen leichter wieder heraus
+* Die Vorderräder von Traktoren sinken jetzt etwas weniger ein als die Hinterräder — wie bei echten Maschinen
+* Radspuren entstehen jetzt nur noch während der Fahrt und vertiefen sich nicht mehr, wenn das Fahrzeug steht
+* Ein Fehler wurde behoben, durch den Motor-Einstellungen bei manchen Fahrzeugen nicht angewendet wurden
+* Jedes Fahrzeug speichert seine Einstellungen jetzt separat und beeinflusst andere nicht
+* Überflüssige Berechnungen wurden entfernt, die bei vielen Fahrzeugen auf der Karte zu Bildraten-Einbrüchen führen konnten
+* Die allgemeine Leistung wurde verbessert — das Spiel läuft jetzt stabiler
+* Einige veraltete und ungenutzte Teile aus früheren Versionen wurden entfernt
+* Die Standardwerte für den Schwierigkeitsgrad wurden aktualisiert — sie sind jetzt besser ausbalanciert
+* HUD wird jetzt zusammen mit der Spieloberfläche ausgeblendet — die separate Taste wurde entfernt
+* HUD-Werte entsprechen jetzt der tatsächlichen Physik
+* Kleinere Korrekturen an der Oberfläche und im Einstellungsmenü
+* Multiplayer verbessert: Server und Clients tauschen jetzt korrekt Daten zu Oberfläche und Fahrzeugzustand aus
+* Nach dem Verlassen von Gras oder Erde auf ein Feld kehrt das Rutschen allmählich zum Normalzustand zurück — kein plötzliches Hängenbleiben mehr
+* Der Wechsel zwischen Feld, Gras, Straße und Objekt bleibt nicht mehr hängen und wird nicht mehr verwechselt
+* Anhänger und Sämaschinen geben ihren Widerstand jetzt an den Traktor weiter, statt wirkungslos zu bleiben
+* Der Kalibrator beeinflusst jetzt korrekt das Rutschen des Traktors bei der Arbeit mit Anhänger oder Sämaschine
+* Der Rutschregler im Kalibrator führt nicht mehr in die Irre — er wirkt
+  über Widerstand und Griffigkeit und schaltet das Durchdrehen der Räder nicht direkt ein oder aus
+* Der Kalibrator zeigt jetzt nur die Einstellungsseiten, die im gewählten Modus tatsächlich die Physik beeinflussen
+* Neuer Modus Nur Straßen: Auf Feldern ist die TTD-Physik komplett
+  ausgeschaltet, während sie auf Gras, Erde, Sand und Kies weiterläuft und diese Oberflächen aufbricht
+* Verbesserte Verformung natürlicher Oberflächen — Räder und Ketten
+  hinterlassen jetzt Spuren auf Gras, Erde, Sand und Kies
+* Beschädigte Straßen werden manuell mit den Terraforming-Werkzeugen des Spiels repariert — nichts repariert sich von selbst
+* Mod-Einstellungen (Schwierigkeit, Oberflächenmodus, Verformung) kann nur der Host ändern, normale Spieler sehen sie nur
+* Verbesserte Leistung: Fahrzeuge ohne Fahrer und ohne aktive Arbeit an der Oberfläche werden nicht mehr in jedem Frame berechnet
+
+]]></de>
+<ru><![CDATA[
+Революционная система динамики сцепления с грунтом, имитирующая реалистичное проскальзывание колес и влияние влажности почвы!
+Испытайте аутентичную физику транспортных средств, где условия грунта влияют на сцепление, эффективность и поведение при вождении.
+
+ОСНОВНЫЕ ВОЗМОЖНОСТИ:
+* Динамическая система влажности почвы с сезонными изменениями
+* Реалистичная физика проскальзывания колес в зависимости от типа поверхности
+* Адаптивная симуляция влажности под погодные условия (циклы дождя/сушки)
+* Полная синхронизация в мультиплеере с поддержкой сохранений
+* Интерактивный HUD с мониторингом проскальзывания и влажности
+* Поддержка всех типов транспорта (тракторы, прицепы, грузовики)
+* Определение типа шасси (гусеницы, сдвоенные колеса, стандартные)
+
+Ваша техника теперь реалистично взаимодействует с грунтом - следите за скользкими условиями и оптимизируйте эффективность работы!
+
+ИСТОРИЯ ИЗМЕНЕНИЙ 1.0.3.8:
+
+* Добавлен встроенный калибратор для тонкой настройки поведения каждого тягача прямо в игре
+* Гусеничная техника теперь оставляет колею так же, как и колёсная
+* Полностью переработана система погружения колёс — поведение стало заметно плавнее и предсказуемее
+* Исправлена ошибка, из-за которой влажность на траве и других природных поверхностях показывалась неправильно
+* Гусеничная техника теперь ведёт себя иначе, чем колёсная — гусеницы меньше проваливаются, меньше буксуют и легче выходят из грязи
+* Передние колёса тракторов теперь проваливаются немного меньше задних — как у настоящей техники
+* Колея от колёс теперь появляется только во время движения и больше не углубляется, когда техника стоит на месте
+* Исправлена ошибка, из-за которой настройки двигателя могли не применяться к некоторым машинам
+* Настройки каждого транспорта теперь сохраняются отдельно и не влияют друг на друга
+* Убраны лишние расчёты, из-за которых могли падать кадры при большом количестве техники на карте
+* Улучшена общая производительность — игра стала работать стабильнее
+* Убраны некоторые устаревшие и неиспользуемые части, которые остались от старых версий
+* Обновлены стандартные значения сложности — теперь они более сбалансированы
+* HUD теперь скрывается вместе с игровым интерфейсом — отдельная кнопка убрана
+* Значения HUD теперь соответствуют реальной физике
+* Внесены небольшие исправления в интерфейс и меню настроек
+* Улучшена работа мода в мультиплеере: сервер и клиенты правильно передают друг другу данные о поверхности и технике
+* После выезда с травы или грязи на поле скольжение плавно возвращается к нормальному — резкого залипания больше нет
+* Переключение между полем, травой, дорогой и объектом больше не залипает и не путается
+* Прицепы и сеялки теперь передают своё сопротивление на трактор, а не «висят» без влияния на физику
+* Калибратор теперь нормально влияет на скольжение трактора, когда он работает с прицепом или сеялкой
+* Ползунок скольжения в калибраторе больше не вводит в заблуждение — он влияет на поведение через сопротивление и сцепление, а не
+  напрямую включает или выключает буксование
+* В калибраторе в разных режимах теперь показываются только те страницы настроек, которые реально влияют на физику в этом режиме
+* Добавлен новый режим Только дороги: на поле физика ТТД полностью выключается, а на траве, грязи, песке и гравии
+  продолжает работать и разбивать их
+* Улучшена деформация натуральных поверхностей — колёса и гусеницы оставляют следы на траве, грязи, песке и гравии
+* Разбитые дороги чинятся вручную игровыми инструментами терраформирования — автоматического восстановления нет
+* Настройки мода (сложность, режим поверхностей, деформация) может менять только хозяин сервера, обычные игроки их только видят
+* Улучшена производительность: техника без водителя и без активной работы с поверхностью больше не обсчитывается каждый кадр
+
+]]></ru>
+<pl><![CDATA[
+Rewolucyjny system dynamiki terenowej symulujący realistyczne poślizg kół i efekty wilgotności gleby!
+Doświadcz autentycznej fizyki pojazdów, gdzie warunki gruntowe wpływają na przyczepność, wydajność i zachowanie podczas jazdy.
+
+GŁÓWNE CECHY:
+* Dynamiczny system wilgotności gleby z sezonowymi zmianami
+* Realistyczna fizyka poślizgu kół w zależności od typu nawierzchni
+* Adaptacyjna symulacja wilgotności dostosowana do warunków pogodowych (cykle deszczu/suszenia)
+* Pełna synchronizacja w trybie multiplayer z obsługą zapisywania gry
+* Interaktywny HUD z monitoringiem poślizgu i wilgotności
+* Obsługa wszystkich typów pojazdów (ciągniki, przyczepy, ciężarówki)
+* Wykrywanie typu podwozia (gąsienice, podwójne koła, standardowe)
+
+Twój sprzęt teraz realistycznie oddziałuje z podłożem - obserwuj śliskie warunki i optymalizuj efektywność pracy!
+
+DZIENNIK ZMIAN 1.0.3.8:
+
+* Dodano wbudowany kalibrator do precyzyjnego dostrajania zachowania każdego ciągnika bezpośrednio w grze
+* Pojazdy gąsienicowe pozostawiają teraz ślady tak samo jak kołowe
+* System zapadania się kół został całkowicie przeprojektowany — zachowanie jest teraz znacznie płynniejsze i bardziej przewidywalne
+* Naprawiono błąd, przez który wilgotność na trawie i innych naturalnych nawierzchniach była wyświetlana nieprawidłowo
+* Pojazdy gąsienicowe zachowują się teraz inaczej niż kołowe — gąsienice mniej się zapadają, mniej ślizgają i łatwiej wychodzą z błota
+* Przednie koła ciągników zapadają się teraz nieco mniej niż tylne — tak jak w prawdziwych maszynach
+* Ślady kół pojawiają się teraz tylko podczas jazdy i nie pogłębiają się, gdy pojazd stoi w miejscu
+* Naprawiono błąd, przez który ustawienia silnika mogły nie być stosowane do niektórych pojazdów
+* Każdy pojazd przechowuje teraz swoje ustawienia osobno i nie wpływa na inne
+* Usunięto zbędne obliczenia, które mogły powodować spadki klatek przy wielu pojazdach na mapie
+* Poprawiono ogólną wydajność — gra działa teraz stabilniej
+* Usunięto niektóre przestarzałe i nieużywane części pozostałe po starszych wersjach
+* Zaktualizowano domyślne wartości poziomu trudności — są teraz lepiej zbalansowane
+* HUD jest teraz ukrywany razem z interfejsem gry — osobny przycisk został usunięty
+* Wartości HUD odpowiadają teraz rzeczywistej fizyce
+* Drobne poprawki w interfejsie i menu ustawień
+* Ulepszono tryb wieloosobowy: serwer i klienci poprawnie wymieniają dane o nawierzchni i stanie pojazdu
+* Po zjechaniu z trawy lub błota na pole poślizg stopniowo wraca do normy — nie ma już nagłego zablokowania
+* Przełączanie między polem, trawą, drogą i obiektem nie zacina się już i nie myli
+* Przyczepy i siewniki przekazują teraz swój opór na ciągnik, zamiast pozostawać bez wpływu na fizykę
+* Kalibrator teraz poprawnie wpływa na poślizg ciągnika podczas pracy z przyczepą lub siewnikiem
+* Suwak poślizgu w kalibratorze nie wprowadza już w błąd — wpływa
+  na zachowanie poprzez opór i przyczepność, a nie bezpośrednio włącza lub wyłącza buksowanie
+* Kalibrator pokazuje teraz tylko te strony ustawień, które faktycznie wpływają na fizykę w wybranym trybie
+* Dodano nowy tryb Tylko drogi: na polu fizyka TTD jest całkowicie
+  wyłączona, a na trawie, błocie, piasku i żwirze nadal działa i rozbija te nawierzchnie
+* Ulepszono deformację naturalnych nawierzchni — koła i gąsienice zostawiają teraz ślady na trawie, błocie, piasku i żwirze
+* Zniszczone drogi naprawia się ręcznie narzędziami do kształtowania terenu — nic nie naprawia się samo
+* Ustawienia moda (poziom trudności, tryb nawierzchni, deformacja) może zmieniać tylko host, zwykli gracze tylko je widzą
+* Poprawiono wydajność: pojazdy bez kierowcy i bez aktywnej pracy z nawierzchnią nie są już przetwarzane w każdej klatce
+
+]]></pl>
+<cz><![CDATA[
+Revoluční systém dynamiky terénu simulující realistické prokluzování kol a účinky vlhkosti půdy!
+Zažijte autentickou fyziku vozidel, kde podmínky terénu ovlivňují trakci, efektivitu a chování při jízdě.
+
+HLAVNÍ VLASTNOSTI:
+* Dynamický systém vlhkosti půdy se sezónními variacemi
+* Realistická fyzika prokluzu kol na základě typů povrchů
+* Adaptivní simulace vlhkosti podle povětrnostních podmínek (cykly deště/suchá)
+* Plná synchronizace v multiplayeru s podporou ukládání hry
+* Interaktivní HUD s monitoringem prokluzu a vlhkosti
+* Podpora všech typů vozidel (traktory, přívěsy, nákladní vozy)
+* Detekce typu podvozku (pásy, dvojité kola, standardní)
+
+Vaše technika nyní realisticky interaguje s terénem - sledujte kluzké podmínky a optimalizujte efektivitu práce!
+
+SEZNAM ZMĚN 1.0.3.8:
+
+* Přidán vestavěný kalibrátor pro jemné doladění chování každého traktoru přímo ve hře
+* Pásová vozidla nyní zanechávají stopy stejně jako kolová
+* Systém zapadání kol byl zcela přepracován — chování je nyní výrazně plynulejší a předvídatelnější
+* Opravena chyba, kdy se vlhkost na trávě a dalších přírodních površích zobrazovala nesprávně
+* Pásová vozidla se nyní chovají jinak než kolová — pásy méně zapadají, méně prokluzují a snáze se dostávají z bláta
+* Přední kola traktorů nyní zapadají o něco méně než zadní — stejně jako u skutečných strojů
+* Stopy kol se nyní objevují pouze při jízdě a již se neprohlubují, když vozidlo stojí
+* Opravena chyba, kdy se nastavení motoru nemuselo použít u některých vozidel
+* Každé vozidlo nyní ukládá svá nastavení samostatně a neovlivňuje ostatní
+* Byly odstraněny zbytečné výpočty, které mohly způsobovat poklesy snímkové frekvence při mnoha vozidlech na mapě
+* Vylepšen celkový výkon — hra nyní běží stabilněji
+* Byly odstraněny některé zastaralé a nepoužívané části z předchozích verzí
+* Aktualizovány výchozí hodnoty obtížnosti — nyní jsou lépe vyvážené
+* HUD se nyní skrývá společně s herním rozhraním — samostatné tlačítko bylo odstraněno
+* Hodnoty HUD nyní odpovídají skutečné fyzice
+* Drobná vylepšení rozhraní a nabídky nastavení
+* Vylepšen multiplayer: server a klienti si nyní správně předávají
+  data o povrchu a stavu vozidla
+* Po sjetí z trávy nebo bláta na pole se prokluz postupně vrací
+  do normálu — žádné náhlé zaseknutí
+* Přepínání mezi polem, trávou, silnicí a objektem už nezamrzá
+  ani se neplete
+* Přívěsy a secí stroje nyní předávají svůj odpor na traktor,
+  místo aby zůstávaly bez vlivu na fyziku
+* Kalibrátor nyní správně ovlivňuje prokluz traktoru při práci
+  s přívěsem nebo secím strojem
+* Posuvník prokluzu v kalibrátoru už nemate — ovlivňuje chování přes odpor a přilnavost, a nezapíná ani nevypíná prokluz přímo
+* Kalibrátor nyní zobrazuje pouze ty stránky nastavení, které skutečně ovlivňují fyziku ve zvoleném režimu
+* Přidán nový režim Pouze silnice: na poli je fyzika TTD zcela vypnutá, zatímco na trávě, blátě, písku a štěrku dál funguje a rozbíjí je
+* Vylepšena deformace přírodních povrchů — kola i pásy nyní zanechávají stopy na trávě, blátě, písku a štěrku
+* Rozbité silnice se opravují ručně nástroji pro terénní úpravy — nic se neopravuje samo
+* Nastavení modu (obtížnost, režim povrchu, deformace) může měnit pouze hostitel, běžní hráči je pouze vidí
+* Vylepšen výkon: vozidla bez řidiče a bez aktivní práce s povrchem se již nepočítají v každém snímku
+
+]]></cz>
+<sk><![CDATA[
+Revolučný systém dynamiky terénu simulujúci realistické preklzávanie kolies a účinky vlhkosti pôdy!
+Zažite autentickú fyziku vozidiel, kde podmienky terénu ovplyvňujú trakciu, efektivitu a správanie pri jazde.
+
+HLAVNÉ VLASTNOSTI:
+* Dynamický systém vlhkosti pôdy so sezónnymi variáciami
+* Realistická fyzika preklzovania kolies na základe typov povrchov
+* Adaptívna simulácia vlhkosti podľa poveternostných podmienok (cykly dažďa/sucho)
+* Plná synchronizácia v multiplajeri s podporou ukladania hry
+* Interaktívny HUD s monitorovaním preklzovania a vlhkosti
+* Podpora všetkých typov vozidiel (traktory, prívesy, nákladné autá)
+* Detekcia typu podvozku (pásy, dvojité kolesá, štandardné)
+
+Vaša technika teraz realisticky interaguje s terénom - sledujte kĺzavé podmienky a optimalizujte efektivitu práce!
+
+ZOZNAM ZMIEN 1.0.3.8:
+
+* Pridaný vstavaný kalibrátor na jemné doladenie správania každého traktora priamo v hre
+* Pásové vozidlá teraz zanechávajú stopy rovnako ako kolesové
+* Systém zapadania kolies bol úplne prepracovaný — správanie je teraz výrazne plynulejšie a predvídateľnejšie
+* Opravená chyba, kedy sa vlhkosť na tráve a iných prírodných povrchoch zobrazovala nesprávne
+* Pásové vozidlá sa teraz správajú inak ako kolesové — pásy menej zapadajú, menej preklzávajú a ľahšie sa dostávajú z blata
+* Predné kolesá traktorov teraz zapadajú o niečo menej ako zadné — rovnako ako u skutočných strojov
+* Stopy kolies sa teraz objavujú iba počas jazdy a už sa neprehlbujú, keď vozidlo stojí
+* Opravená chyba, kedy sa nastavenia motora nemuseli použiť u niektorých vozidiel
+* Každé vozidlo teraz ukladá svoje nastavenia samostatne a neovplyvňuje ostatné
+* Boli odstránené zbytočné výpočty, ktoré mohli spôsobovať poklesy snímkovej frekvencie pri mnohých vozidlách na mape
+* Vylepšený celkový výkon — hra teraz beží stabilnejšie
+* Boli odstránené niektoré zastarané a nepoužívané časti z predchádzajúcich verzií
+* Aktualizované predvolené hodnoty obtiažnosti — teraz sú lepšie vyvážené
+* HUD sa teraz skrýva spolu s herným rozhraním — samostatné tlačidlo bolo odstránené
+* Hodnoty HUD teraz zodpovedajú skutočnej fyzike
+* Drobn
+* Vylepšený multiplayer: server a klienti si teraz správne odovzdávajú údaje o povrchu a stave vozidla
+* Po zídení z trávy alebo blata na pole sa šmyk postupne vracia do normálu — žiadne náhle zaseknutie
+* Prepínanie medzi poľom, trávou, cestou a objektom už nezamŕza ani sa nemýli
+* Prívesy a sejačky teraz odovzdávajú svoj odpor na traktor, namiesto aby zostávali bez vplyvu na fyziku
+* Kalibrátor teraz správne ovplyvňuje šmyk traktora pri práci s prívesom alebo sejačkou
+* Posuvník šmyku v kalibrátore už nemýli — ovplyvňuje správanie cez odpor a priľnavosť, a nezapína ani nevypína šmyk priamo
+* Kalibrátor teraz zobrazuje iba tie stránky nastavení, ktoré skutočne ovplyvňujú fyziku vo zvolenom režime
+* Pridaný nový režim Iba cesty: na poli je fyzika TTD úplne
+  vypnutá, zatiaľ čo na tráve, blate, piesku a štrku ďalej funguje a rozbíja ich
+* Vylepšená deformácia prírodných povrchov — kolesá aj pásy teraz zanechávajú stopy na tráve, blate, piesku a štrku
+* Rozbité cesty sa opravujú ručne nástrojmi na terénne úpravy — nič sa neopravuje samo
+* Nastavenia modu (obtiažnosť, režim povrchu, deformácia) môže meniť iba hostiteľ, bežní hráči ich iba vidia
+* Vylepšený výkon: vozidlá bez vodiča a bez aktívnej práce s povrchom sa už nepočítajú v každom snímku
+]]></sk>
+<it><![CDATA[
+Sistema rivoluzionario di dinamica del terreno che simula slittamento delle ruote e umidità del suolo in modo realistico!
+Vivi una fisica dei veicoli autentica, dove le condizioni del terreno influenzano trazione, efficienza e comportamento di guida.
+
+CARATTERISTICHE PRINCIPALI:
+* Sistema dinamico di umidità del suolo con variazioni stagionali
+* Fisica realistica dello slittamento delle ruote in base al tipo di terreno
+* Simulazione dell'umidità adattiva alle condizioni meteo (cicli pioggia/secco)
+* Sincronizzazione multiplayer completa con supporto ai salvataggi
+* HUD interattivo con monitoraggio di slittamento e umidità
+* Supporto per tutti i tipi di veicoli (trattori, rimorchi, camion)
+* Rilevamento del tipo di telaio (cingoli, doppie ruote, standard)
+
+I tuoi veicoli ora interagiscono realisticamente con il terreno: osserva le condizioni scivolose e ottimizza l'efficienza del tuo lavoro!
+
+REGISTRO MODIFICHE 1.0.3.8:
+
+* Aggiunto calibratore integrato per la messa a punto del comportamento di ogni trattore direttamente in gioco
+* I veicoli cingolati ora lasciano tracce proprio come quelli gommati
+* Il sistema di affondamento delle ruote è stato completamente riprogettato — il comportamento è ora molto più fluido e prevedibile
+* Risolto un problema per cui l'umidità su erba e altre superfici naturali veniva mostrata in modo errato
+* I veicoli cingolati ora si comportano diversamente da quelli gommati — i cingoli affondano meno, slittano meno e si liberano più facilmente
+* Le ruote anteriori dei trattori ora affondano leggermente meno di quelle posteriori — proprio come sulle macchine reali
+* Le tracce delle ruote ora compaiono solo durante la guida e non si approfondiscono più quando il veicolo è fermo
+* Risolto un bug per cui le impostazioni del motore potevano non essere applicate ad alcuni veicoli
+* Ogni veicolo ora salva le proprie impostazioni separatamente e non influisce sugli altri
+* Rimossi calcoli inutili che potevano causare cali di frame con molti veicoli sulla mappa
+* Migliorate le prestazioni generali — il gioco ora gira in modo più stabile
+* Rimossi alcuni elementi obsoleti e inutilizzati rimasti dalle versioni precedenti
+* Aggiornati i valori predefiniti di difficoltà — ora sono meglio bilanciati
+* L'HUD ora si nasconde insieme all'interfaccia di gioco — il tasto separato è stato rimosso
+* I valori dell'HUD ora corrispondono alla fisica reale
+* Piccole correzioni all'interfaccia e al menu delle impostazioni
+* Migliorato il multiplayer: server e client ora si scambiano correttamente i dati su superficie e stato del veicolo
+* Dopo essere usciti da erba o fango su un campo, lo slittamento ritorna gradualmente alla normalità — niente più blocchi improvvisi
+* Il passaggio tra campo, erba, strada e oggetto non si blocca più e non si confonde
+* Rimorchi e seminatrici ora trasmettono la loro resistenza al trattore, invece di restare senza effetto sulla fisica
+* Il calibratore ora influenza correttamente lo slittamento del trattore quando lavora con rimorchio o seminatrice
+* Il cursore dello slittamento nel calibratore non trae più in inganno —
+  agisce tramite resistenza e aderenza, e non attiva o disattiva direttamente il pattinamento
+* Il calibratore ora mostra solo le pagine di impostazioni che influenzano davvero la fisica nella modalità scelta
+* Aggiunta una nuova modalità Solo strade: sui campi la fisica TTD è completamente disattivata, mentre su erba, fango, sabbia e ghiaia
+  continua a funzionare e a romperle
+* Migliorata la deformazione delle superfici naturali — ruote e cingoli ora lasciano tracce su erba, fango, sabbia e ghiaia
+* Le strade rotte si riparano manualmente con gli strumenti di terraformazione del gioco — nulla si ripara da solo
+* Le impostazioni del mod (difficoltà, modalità superficie, deformazione)può modificarle solo l'host, i giocatori normali le vedono soltanto
+* Prestazioni migliorate: i veicoli senza conducente e senza lavoro attivo sulla superficie non vengono più elaborati ogni frame
+
+]]></it>
+<fr><![CDATA[
+Système révolutionnaire de dynamique du terrain qui simule le patinage des roues et les effets de l'humidité du sol de manière réaliste!
+Découvrez une physique des véhicules authentique où les conditions du sol affectent la traction, l'efficacité et le comportement de conduite.
+
+CARACTÉRISTIQUES PRINCIPALES:
+* Système d'humidité du sol dynamique avec variations saisonnières
+* Physique réaliste du patinage des roues basée sur les types de sol
+* Simulation de l'humidité adaptative aux conditions météo (cycles pluie/sec)
+* Synchronisation multijoueur complète avec support des sauvegardes
+* HUD interactif avec surveillance du patinage et de l'humidité
+* Support pour tous les types de véhicules (tracteurs, remorques, camions)
+* Détection du type de châssis (chenilles, doubles roues, standard)
+
+Vos véhicules interagissent désormais de manière réaliste avec le terrain - surveillez les conditions glissantes et optimisez l'efficacité de votre travail!
+
+JOURNAL DES MODIFICATIONS 1.0.3.8:
+
+* Ajout d'un calibrateur intégré pour ajuster finement le comportement de chaque tracteur directement en jeu
+* Les véhicules à chenilles laissent désormais des traces comme les véhicules à roues
+* Le système d'enfoncement des roues a été entièrement repensé — le comportement est désormais nettement plus fluide et prévisible
+* Correction d'un problème où l'humidité sur l'herbe et autres surfaces naturelles s'affichait incorrectement
+* Les véhicules à chenilles se comportent désormais différemment des véhicules à roues — les chenilles s'enfoncent moins, patinent moins et se dégagent plus facilement
+* Les roues avant des tracteurs s'enfoncent désormais légèrement moins que les roues arrière — comme sur les vraies machines
+* Les traces de roues n'apparaissent plus que pendant la conduite et ne s'approfondissent plus lorsque le véhicule est à l'arrêt
+* Correction d'un bug où les réglages du moteur pouvaient ne pas s'appliquer à certains véhicules
+* Chaque véhicule enregistre désormais ses propres réglages séparément et n'affecte pas les autres
+* Suppression de calculs inutiles qui pouvaient provoquer des chutes de images avec de nombreux véhicules sur la carte
+* Amélioration des performances générales — le jeu tourne désormais plus stable
+* Suppression de certains éléments obsolètes et inutilisés hérités des versions précédentes
+* Mise à jour des valeurs de difficulté par défaut — elles sont désormais mieux équilibrées
+* Le HUD se cache maintenant avec l'interface du jeu — le bouton séparé a été supprimé
+* Les valeurs du HUD correspondent désormais à la physique réelle
+* Petites corrections dans l'interface et le menu des paramètres
+* Multijoueur amélioré : serveur et clients échangent désormais correctement les données de surface et d'état du véhicule
+* Après être sorti de l'herbe ou de la boue sur un champ, le patinage revient progressivement à la normale — plus de blocage soudain
+* Le passage entre champ, herbe, route et objet ne se bloque plus et ne se confond plus
+* Les remorques et semoirs transmettent désormais leur résistance au tracteur, au lieu de rester sans effet sur la physique
+* Le calibrateur influence désormais correctement le patinage du tracteur lorsqu'il travaille avec une remorque ou un semoir
+* Le curseur de patinage du calibrateur n'induit plus en erreur — il agit
+  via la résistance et l'adhérence, et n'active ni ne désactive pas directement le patinage
+* Le calibrateur n'affiche désormais que les pages de réglages qui influencent réellement la physique dans le mode choisi
+* Ajout d'un nouveau mode Routes uniquement: sur les champs, la physique TTD est complètement désactivée, tandis que sur herbe, boue, 
+  sable et gravier elle continue de fonctionner et de les casser
+* Déformation améliorée des surfaces naturelles — roues et chenilles laissent désormais des traces sur herbe, boue, sable et gravier
+* Les routes abîmées se réparent manuellement avec les outils de terraformation du jeu — rien ne se répare tout seul
+* Les réglages du mod (difficulté, mode de surface, déformation) ne
+  peuvent être modifiés que par l'hôte, les joueurs normaux les voient seulement
+* Performances améliorées : les véhicules sans conducteur et sans travail actif sur la surface ne sont plus traités à chaque image
+
+]]></fr>
+    </description>
+
+	<iconFilename>icon_TTD.dds</iconFilename>
+	<multiplayer supported="true"/>
+
+    <extraSourceFiles>
+        <sourceFile filename="shared/TTD_Shared.lua"/>
+        <sourceFile filename="scr/TTD_Profile.lua"/>
+        <sourceFile filename="scr/TTD_Events.lua"/>
+        <sourceFile filename="systems/MoistureSystem.lua"/>
+        <sourceFile filename="systems/SlipSystem.lua"/>
+        <sourceFile filename="systems/TTDStateManager.lua"/>
+        <sourceFile filename="systems/TTD_NaturalSystem.lua"/>
+        <sourceFile filename="systems/WheelSinkSystem.lua"/>
+        <sourceFile filename="systems/TTD_TrailerResistance.lua"/>
+        <sourceFile filename="systems/TTD_TerrainDeformation.lua"/>
+        <sourceFile filename="scr/TTD_MP.lua"/>
+        <sourceFile filename="scr/TTD_Settings.lua"/>
+        <sourceFile filename="scr/TTD_HUD.lua"/>
+        <sourceFile filename="scr/TTD.lua"/>
+        <sourceFile filename="scr/TTD_Calibration.lua"/>
+        <sourceFile filename="TTD_Register.lua"/>
+    </extraSourceFiles>
+	
+	<l10n filenamePrefix="translation/l10n" />
+	
+	<actions>
+        <action name="TTD_MOVE_HUD"          category="VEHICLE" axisType="HALF" />
+        <action name="TTD_CALIBRATION"       category="VEHICLE" axisType="HALF" />
+		<action name="TTD_CAL_TOGGLE_MOUSE"  category="VEHICLE" axisType="HALF" />
+    </actions>
+    
+    <inputBinding>
+        <actionBinding action="TTD_MOVE_HUD">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lctrl KEY_y" axisComponent="+" neutralInput="0" index="1" />
+        </actionBinding>
+		<actionBinding action="TTD_CALIBRATION">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lctrl KEY_c" axisComponent="+" neutralInput="0" index="1" />
+        </actionBinding>
+		<actionBinding action="TTD_CAL_TOGGLE_MOUSE">
+            <binding device="KB_MOUSE_DEFAULT" input="MOUSE_BUTTON_MIDDLE" axisComponent="+" neutralInput="0" index="3"/>
+        </actionBinding>
+    </inputBinding>
+	
+</modDesc>

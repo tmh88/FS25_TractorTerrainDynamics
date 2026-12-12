@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="ui_ttdSettings_title"           text="Tractor Terrain Dynamics"/>
+        <text name="ui_ttdDifficulty_title"         text="Difficulty"/>
+        <text name="ui_ttdDifficulty_description"   text="Adjusts terrain physics intensity. Easy — almost standard game physics. Hard — extreme realism with deep sinking and strong wheel slip."/>
+        <text name="ui_ttdDifficulty_easy"          text="Easy"/>
+        <text name="ui_ttdDifficulty_medium"        text="Medium"/>
+        <text name="ui_ttdDifficulty_hard"          text="Hard"/>
+        <text name="ui_ttdSurfaceMode_title"        text="Surface Mode"/>
+        <text name="ui_ttdSurfaceMode_roads_only"   text="Roads Only"/>
+        <text name="ui_ttdSurfaceMode_description"  text="Which surfaces TTD affects. Field only — physics on fields only. Field &amp; Roads — full physics. Roads Only — field physics disabled (perfect for compatibility with other field physics mods), but natural surfaces and road deformation remain active."/>
+        <text name="ui_ttdSurfaceMode_field_only"   text="Field only"/>
+        <text name="ui_ttdSurfaceMode_full"         text="Field and roads"/>
+        <text name="ui_ttdDeformation_title"        text="Field Road Deformation"/>
+        <text name="ui_ttdDeformation_description"  text="Enables ground deformation on field roads (grass, mud, sand and gravel). Does not work on fields. Disable for better performance."/>
+        <text name="ui_ttdDeformation_off"          text="Off"/>
+        <text name="ui_ttdDeformation_on"           text="On"/>
+        <text name="ui_ttdDeformation_locked"       text="Not available in 'Field only' mode"/>
+
+        <text name="input_TTD_CALIBRATION"          text="TTD Calibration"/>
+        <text name="input_TTD_CAL_TOGGLE_MOUSE"     text="TTD Cursor Toggle"/>
+        <text name="input_TTD_MOVE_HUD"             text="Move TTD HUD"/>
+
+        <text name="ttd_param_grip_soil"            text="Rolling Resistance"/>
+        <text name="ttd_param_wheel_grip"           text="Wheel Slip"/>
+        <text name="ttd_param_surface_grip"         text="Surface Grip"/>
+        <text name="ttd_param_wet_limit"            text="Moisture Influence"/>
+        <text name="ttd_param_tractor_float"        text="Sink Depth"/>
+
+        <text name="ttd_param_puller_change_down"   text="Speed sink rate"/>
+        <text name="ttd_param_puller_change_up"     text="Speed recovery"/>
+        <text name="ttd_param_dig_sink_rate"        text="Speed dig rate"/>
+        <text name="ttd_param_dig_sink_max"         text="Max dig"/>
+        <text name="ttd_param_dig_speed"            text="Dig speed"/>
+		<text name="ttd_param_sink_depression"      text="Sink in Depression"/>
+        <text name="ttd_param_sink_hill"            text="Sink on Hill"/>
+        <text name="ttd_param_sink_asym_pow"        text="Asymmetry Power"/>
+
+        <text name="ttd_dry"                        text="dry"/>
+        <text name="ttd_wet"                        text="wet"/>
+        <text name="ttd_natural_grass"              text="Grass"/>
+        <text name="ttd_natural_dirt"               text="Dirt"/>
+        <text name="ttd_natural_sand"               text="Sand"/>
+        <text name="ttd_natural_gravel"             text="Gravel"/>
+		
+		<text name="ttd_deform_depth"     text="Rut Depth"/>
+        <text name="ttd_deform_max_depth" text="Max Depth"/>
+        <text name="ttd_deform_segment"   text="Rut Frequency"/>
+        <text name="ttd_deform_speed"     text="Rut Speed"/>
+        <text name="ttd_deform_width_min" text="Min Width"/>
+        <text name="ttd_deform_width_max" text="Max Width"/>
+        <text name="ttd_deform_wet_min"   text="Wet Min"/>
+        <text name="ttd_deform_wet_max"   text="Wet Max"/>
+		
+		<text name="ttd_roadMapTitle" text="Road Damage"/>
+        <text name="ttd_roadState1"   text="New"/>
+        <text name="ttd_roadState2"   text="Worn"/>
+        <text name="ttd_roadState3"   text="Damaged"/>
+        <text name="ttd_roadState4"   text="Heavy Damage"/>
+        <text name="ttd_roadState5"   text="Destroyed"/>
+		<text name="ttd_preset_label" text="Preset"/>
+
+        <text name="ttd_admin_only"                 text="Server administrators only"/>
+		<text name="ttd_deformation_hint_title"     text="Terrain Deformation"/>
+        <text name="ttd_deformation_hint_text"      text="Your wheels are deforming the terrain. Repair it with terraforming tools."/>
+    </texts>
+</l10n>

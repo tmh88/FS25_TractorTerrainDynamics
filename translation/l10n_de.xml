@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="ui_ttdSettings_title"           text="Traktor-Physik auf dem Feld"/>
+        <text name="ui_ttdDifficulty_title"         text="Schwierigkeit"/>
+        <text name="ui_ttdDifficulty_description"   text="Passt die Intensität der Bodenphysik an. Einfach — fast Standard-Spielphysik. Schwer — extremer Realismus mit tiefem Feststecken und starkem Radschlupf."/>
+        <text name="ui_ttdDifficulty_easy"          text="Einfach"/>
+        <text name="ui_ttdDifficulty_medium"        text="Mittel"/>
+        <text name="ui_ttdDifficulty_hard"          text="Schwer"/>
+        <text name="ui_ttdSurfaceMode_title"        text="Oberflächenmodus"/>
+        <text name="ui_ttdSurfaceMode_roads_only"   text="Nur Straßen"/>
+        <text name="ui_ttdSurfaceMode_description"  text="Auf welchen Oberflächen TTD wirkt. Nur Feld — Physik nur auf Feldern. Feld &amp; Straßen — volle Physik. Nur Straßen — Feldphysik deaktiviert (perfekt für Kompatibilität mit anderen Feldphysik-Mods), aber Naturflächen und Straßenverformung bleiben aktiv."/>
+        <text name="ui_ttdSurfaceMode_field_only"   text="Nur Feld"/>
+        <text name="ui_ttdSurfaceMode_full"         text="Feld und Straßen"/>
+        <text name="ui_ttdDeformation_title"        text="Feldweg-Verformung"/>
+        <text name="ui_ttdDeformation_description"  text="Aktiviert Bodenverformung auf Feldwegen (Gras, Schlamm, Sand und Kies). Funktioniert nicht auf Feldern. Deaktivieren für bessere Leistung."/>
+        <text name="ui_ttdDeformation_off"          text="Aus"/>
+        <text name="ui_ttdDeformation_on"           text="An"/>
+        <text name="ui_ttdDeformation_locked"       text="Im Modus „Nur Feld“ nicht verfügbar"/>
+
+        <text name="input_TTD_CALIBRATION"          text="TTD Kalibrierung"/>
+        <text name="input_TTD_CAL_TOGGLE_MOUSE"     text="TTD Cursor"/>
+        <text name="input_TTD_MOVE_HUD"             text="TTD HUD verschieben"/>
+
+        <text name="ttd_param_grip_soil"            text="Rollwiderstand"/>
+        <text name="ttd_param_wheel_grip"           text="Radschlupf"/>
+        <text name="ttd_param_surface_grip"         text="Bodenhaftung"/>
+        <text name="ttd_param_wet_limit"            text="Nässe-Einfluss"/>
+        <text name="ttd_param_tractor_float"        text="Traktor-Einsinken"/>
+
+        <text name="ttd_param_puller_change_down"   text="Einsinkgeschwindigkeit"/>
+        <text name="ttd_param_puller_change_up"     text="Erholungsgeschwindigkeit"/>
+        <text name="ttd_param_dig_sink_rate"        text="Grabgeschwindigkeit"/>
+        <text name="ttd_param_dig_sink_max"         text="Max. Eingraben"/>
+        <text name="ttd_param_dig_speed"            text="Grabgeschwindigkeit"/>
+
+        <text name="ttd_dry"                        text="trocken"/>
+        <text name="ttd_wet"                        text="nass"/>
+        <text name="ttd_natural_grass"              text="Gras"/>
+        <text name="ttd_natural_dirt"               text="Schlamm"/>
+        <text name="ttd_natural_sand"               text="Sand"/>
+        <text name="ttd_natural_gravel"             text="Kies"/>
+		<text name="ttd_preset_label"               text="Preset"/>
+		
+		<text name="ttd_deform_depth"               text="Spurtiefe"/>
+        <text name="ttd_deform_max_depth"           text="Maximale Tiefe"/>
+        <text name="ttd_deform_segment"             text="Spurhäufigkeit"/>
+        <text name="ttd_deform_speed"               text="Spurbildungsgeschwindigkeit"/>
+        <text name="ttd_deform_width_min"           text="Minimale Breite"/>
+        <text name="ttd_deform_width_max"           text="Maximale Breite"/>
+        <text name="ttd_deform_wet_min"             text="Nässe minimal"/>
+        <text name="ttd_deform_wet_max"             text="Nässe maximal"/>
+
+        <text name="ttd_admin_only"                 text="Nur für Server-Admins"/>
+		<text name="ttd_deformation_hint_title"     text="Geländeverformung"/>
+        <text name="ttd_deformation_hint_text"      text="Deine Räder verformen das Gelände. Repariere es mit Terraforming-Werkzeugen."/>
+    </texts>
+</l10n>
