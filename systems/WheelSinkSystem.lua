@@ -186,6 +186,7 @@ local function applyTargetRadius(wheel, targetRadius, dt, spec, vehicle, role)
     if math.abs(wheel.physics.radius - newRadius) > sinkConfig.MIN_CHANGE then
         wheel.physics.radius = newRadius
         wheel.physics.isPositionDirty = true
+		if spec then spec._radiusSettled = false end
 
         if wheel.physics.wheelShape ~= 0 and wheel.physics.wheelShapeCreated
             and wheel.physics.displacementAllowed then
