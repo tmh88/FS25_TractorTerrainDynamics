@@ -290,7 +290,7 @@ local function updateWheelPhysics(vehicle, wheelIndex, wheel, spec, dt, role)
                 (wheel._ttdDigSink or 0) + effectiveSlip * sinkRate * roleMult * cargoMult * diffMult * digMult,
                 sinkMax * diffMult
             )
-	        elseif speed >= (sinkConfig.DIG_SPEED_DEFAULT or 5.0) then
+	    elseif speed >= (sinkConfig.DIG_SPEED_DEFAULT or 5.0) then
             wheel._ttdDigSink = 0
         elseif wheel._ttdDigSink and wheel._ttdDigSink > 0 then
             wheel._ttdDigSink = wheel._ttdDigSink * 0.9
