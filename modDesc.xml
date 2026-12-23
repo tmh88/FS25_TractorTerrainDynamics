@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="116">
 	<author>WDmods</author>
-    <version>1.0.3.9</version>
+    <version>1.0.4.0</version>
     <title>Tractor Terrain Dynamics
 	  <en>Tractor Terrain Dynamics</en>
 	  <de>Traktor-Gelände-Dynamik</de>
@@ -14,6 +14,10 @@
 	</title>
     <description>
 <en><![CDATA[
+CHANGELOG 1.0.4.0:
+* Mod no longer overrides engine load, which made the automatic gearbox hold low gears
+* Off-field wheel radius reset now re-arms after every field visit
+
 CHANGELOG 1.0.3.9 (dedicated server optimisation):
 * Removed repeated disk reads of vehicles.xml and vehicle config files
 * Fixed Lua error spam when all wheels lose ground contact
