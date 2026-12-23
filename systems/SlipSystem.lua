@@ -260,7 +260,6 @@ function TTD_SlipSystem.applyEngineEffects(vehicle, eff)
         }
     end
 
-    motor.loadPercentage = math.min(100, motor.ttdOriginalValues.originalLoad + eff.loadIncrease)
     motor.consumptionMultiplier = motor.ttdOriginalValues.consumptionMultiplier * eff.fuelMultiplier
 end
 
