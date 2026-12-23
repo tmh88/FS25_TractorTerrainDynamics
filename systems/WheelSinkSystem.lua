@@ -164,6 +164,10 @@ local function applyTargetRadius(wheel, targetRadius, dt, spec, vehicle, role)
     if wheel._ttdDigSink and wheel._ttdDigSink > 0 then
         targetRadius = targetRadius * (1.0 - wheel._ttdDigSink)
     end
+    if Shared.isTracksChassis(vehicle) then
+        local trkMin = (sinkConfig.TRACKS and sinkConfig.TRACKS.MIN_RADIUS_FACTOR) or 0.90
+        targetRadius = math.max(targetRadius, wheel.ttdOriginalRadius * trkMin)
+    end
     local finalRadius = targetRadius
     if wheel.uytWearMultiplier then
         local uytWantedRadius = wheel.ttdOriginalRadius * wheel.uytWearMultiplier
@@ -286,8 +290,11 @@ local function updateWheelPhysics(vehicle, wheelIndex, wheel, spec, dt, role)
                 (wheel._ttdDigSink or 0) + effectiveSlip * sinkRate * roleMult * cargoMult * diffMult * digMult,
                 sinkMax * diffMult
             )
-        elseif speed >= (sinkConfig.DIG_SPEED_DEFAULT or 5.0) then
+	        elseif speed >= (sinkConfig.DIG_SPEED_DEFAULT or 5.0) then
             wheel._ttdDigSink = 0
+        elseif wheel._ttdDigSink and wheel._ttdDigSink > 0 then
+            wheel._ttdDigSink = wheel._ttdDigSink * 0.9
+            if wheel._ttdDigSink < 0.005 then wheel._ttdDigSink = 0 end
         end
     else
         wheel._ttdDigSink = nil
