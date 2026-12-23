@@ -843,7 +843,6 @@ function Internal.restoreOriginalPhysics(self)
     if self.spec_motorized and self.spec_motorized.motor then
         local motor = self.spec_motorized.motor
         if motor.ttdOriginalValues then
-            motor.loadPercentage = motor.ttdOriginalValues.originalLoad or 20
             motor.consumptionMultiplier = motor.ttdOriginalValues.consumptionMultiplier or 1.0
         end
     end
