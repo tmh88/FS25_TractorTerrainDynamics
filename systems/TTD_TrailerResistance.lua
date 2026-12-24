@@ -201,6 +201,9 @@ function TTD_TrailerResistance.apply(vehicle, slipIntensity)
     local avg, pen
     p.sink, avg, pen = getSinkModifier(vehicle, gType, moist)
     local total = calculateTotalResistance(p, vehicle)
+    local prev = spec._ttdSmoothResistance
+    if prev then total = prev + (total - prev) * 0.25 end
+    spec._ttdSmoothResistance = total
     spec.currentTrailerResistance = total * 100
     local roll = calculateRollingMultiplier(role, total)
     local fric = calculateFrictionMultiplier(role, p.sink, moist, slip, pen)
