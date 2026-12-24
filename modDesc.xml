@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <modDesc descVersion="116">
 	<author>WDmods</author>
-    <version>1.0.4.1</version>
+    <version>1.0.4.2</version>
     <title>Tractor Terrain Dynamics
 	  <en>Tractor Terrain Dynamics</en>
 	  <de>Traktor-Gelände-Dynamik</de>
@@ -14,6 +14,9 @@
 	</title>
     <description>
 <en><![CDATA[
+CHANGELOG 1.0.4.2:
+* Implement towing drag (drills, planters, cultivators) roughly halved; still heavier in wet, loose soil. Trailers unchanged
+
 CHANGELOG 1.0.4.1:
 * Tracked tractors can no longer dig in below their 90% sink limit
 * Dig-in eases off once a vehicle stops struggling, instead of spiralling down
